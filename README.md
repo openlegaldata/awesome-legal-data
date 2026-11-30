@@ -279,6 +279,7 @@ Most resources are openly available.
 - [Scripts to crawl English legal corpora](https://github.com/iliaschalkidis/LegalCrawler)
 - [LEGAL-BERT: The Muppets straight out of Law School](https://arxiv.org/abs/2010.02559)
 - [Law-OMNI-BERT-Project](https://github.com/Lukas-Justen/Law-OMNI-BERT-Project)
+- [eml-bates-pdf - Zero-dependency offline Python 3 CLI for scanning .eml/.mbox email archives with SHA-256 chain-of-custody digests, sequential Bates numbering, and CSV/Markdown e-discovery exhibit logs.](https://github.com/hanzili/eml-bates-pdf)
 
 ## Other links
 
