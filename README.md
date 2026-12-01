@@ -277,6 +277,7 @@ Most resources are openly available.
 
 - [Blackstone - A spaCy pipeline and model for NLP on unstructured legal text.](https://github.com/ICLRandD/Blackstone)
 - [Pseudo-anonymization of French legal cases](https://github.com/ELS-RD/anonymisation)
+- [VeilPress - Browser-offline forensic PDF & scanned-document OCR redaction, Auto-PII scrubbing, zero-leak verification, and Bates Exhibit Packet tool](https://lukaslabs.top/veilpress)
 - [Scripts to crawl English legal corpora](https://github.com/iliaschalkidis/LegalCrawler)
 - [LEGAL-BERT: The Muppets straight out of Law School](https://arxiv.org/abs/2010.02559)
 - [Law-OMNI-BERT-Project](https://github.com/Lukas-Justen/Law-OMNI-BERT-Project)
