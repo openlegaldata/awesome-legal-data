@@ -214,6 +214,7 @@ Most resources are openly available.
 - [OpenNyAI Datasets](https://opennyai.org/datasets) — Indian legal NLP datasets (judgment summarization, QA, translation). *(Open)*
 - [ILDC (Indian Legal Documents Corpus)](https://github.com/Legal-NLP-EkStep/ILDC) — Public datasets for Indian judgment analysis/summarization (various releases). *(Open)*
 - [eCourtsIndia.com](https://ecourtsindia.com/) — Complete Case details, Orders & judgments (SC/HC/District Courts/tribunals), Research on Lawyers & litigants; full-text search. *(Open)*
+- [India Financial Advertising Rules Register](https://github.com/Saurav1303/india-financial-advertising-rules-register) — Advertising and disclosure rules for regulated financial firms in India (SEBI, RBI, IRDAI, AMFI): 47 rows covering 44 rules, each with the regulator, document, date, clause and source link, and whether it was checked against the official text. CSV, CC BY 4.0. [DOI](https://doi.org/10.5281/zenodo.24588433) · [Live reference](https://www.brownmenmarketing.com/tools/disclaimer-generator/). *(Open)*
 
 ### China
 
