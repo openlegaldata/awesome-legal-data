@@ -41,6 +41,7 @@ Most resources are openly available.
 - [EU Open Data Portal — Cellar](https://op.europa.eu/en/web/about-us/our-data) — Linked Data repository for EU legal documents (RDF/SPARQL). *(Open, API)*
 - [MultiEURLEX - A multi-lingual and multi-label legal document classification dataset for zero-shot cross-lingual transfer](https://arxiv.org/abs/2109.00904)
 - [Mining Legal Arguments in Court Decisions - Data and software (European Court of Human Rights (ECHR))](https://github.com/trusthlt/mining-legal-arguments)
+- [EUR-Lex Scraper (Apify)](https://apify.com/andreaajohansen/eur-lex-cellar) — Search and export EU legislation (regulations, directives, decisions) with CELEX, dates, in-force status, EuroVoc, ELI, PDF/HTML links and optional full text in 24 languages, as JSON/CSV/Excel, via the official CELLAR SPARQL/REST API. *(Commercial, API)* [[HF](https://huggingface.co/datasets/gtmfm-data/eu-legislation-eurlex-sample)]
 
 *(Tip: The EU **N‑Lex** portal links to the official law databases of all EU/EEA countries.)*
 
