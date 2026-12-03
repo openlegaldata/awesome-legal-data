@@ -97,6 +97,7 @@ Most resources are openly available.
 - [CENDOJ](https://www.poderjudicial.es/cgpj/en/Services/CENDOJ/) — Judicial Documentation Center (Supreme Court & higher courts’ jurisprudence). *(Open)*
 - [Westlaw Spain](https://www.thomsonreuters.es/es/soluciones-juridicas/westlaw) — Case law, legislation, commentary. *(Commercial)*
 - [La Ley (Wolters Kluwer)](https://laley.wolterskluwer.es/) — Spanish legal research platform. *(Commercial)*
+- [Spain Immigration Forms (EX series)](https://github.com/Lvalentine16/spain-immigration-forms) — Structured metadata for the 27 official immigration application forms (modelos EX) of the Ministry of Inclusion: official names, English and Ukrainian titles, links to the official PDFs. JSON and CSV, CC BY 4.0. *(Open)*
 
 
 ### Netherlands
