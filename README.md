@@ -271,6 +271,7 @@ Most resources are openly available.
 
 - [LexGLUE: A Benchmark Dataset for Legal Language Understanding in English](https://github.com/coastalcph/lex-glue)
 - [PileOfLaw](https://github.com/Breakend/PileOfLaw)
+- [Nigeria NDPA 2023 & GAID 2025 Schedule 2 Dataset](https://github.com/NijTeck/ndpa-gaid-2025-checklist) - Open-source machine-readable JSON reference and CLI for Nigeria's NDPA 2023 statutory rights, Section 25 lawful bases, 72-hour WAT breach window, and GAID 2025 Schedule 2 Compliance Audit Return checklist (maintained by [Estreat](https://estreat.ng/)).
 - [Lebanese Legislation](https://huggingface.co/datasets/taktekhq/lebanese-legislation) - Lebanese laws, decrees, court rulings and Official Gazette in Arabic and French, with an amendment and citation graph (Parquet, updated nightly).
 
 ## Tools
