@@ -272,6 +272,7 @@ Most resources are openly available.
 - [LexGLUE: A Benchmark Dataset for Legal Language Understanding in English](https://github.com/coastalcph/lex-glue)
 - [PileOfLaw](https://github.com/Breakend/PileOfLaw)
 - [Lebanese Legislation](https://huggingface.co/datasets/taktekhq/lebanese-legislation) - Lebanese laws, decrees, court rulings and Official Gazette in Arabic and French, with an amendment and citation graph (Parquet, updated nightly).
+- [Who labelled AI datasets, as their papers state](https://expertdataforai.com/who-labelled-datasets/) - Nine rows on legal datasets and benchmarks such as CUAD, MAUD, ContractNLI, LegalBench and CaseHOLD: what the paper of each states about the people who wrote its labels or questions (who they were, how many, how the work was checked, and pay as the paper states it), with a link to each paper and the date it was read. By Expert Data for AI. CSV and JSON; CC BY 4.0 except quotations.
 
 ## Tools
 
