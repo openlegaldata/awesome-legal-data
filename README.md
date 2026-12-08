@@ -28,6 +28,7 @@ Most resources are openly available.
 - [CUAD](https://www.atticusprojectai.org/cuad) — Contract Understanding Atticus Dataset with expert-annotated clauses across 13 categories. *(Open)*
 - [Massive Legal Embedding Benchmark (MLEB)](https://isaacus.com/mleb) - A multidomain open-source benchmark for legal information retrieval. *(Open)*
 - [The Chancery Lane Project (TCLP)](https://labs.chancerylaneproject.org/project/tclp-clause-library/) — Open library of climate-aligned contract clauses across multiple jurisdictions *(Open)*
+- [Surrogacy Laws and Costs by Country](https://github.com/blowxian/surrogacy-laws-costs-dataset) — Surrogacy-law summaries for 16 destination countries, residence-country rules for 15 countries or regions, and all 50 US states plus DC, with separate sourced cost inputs and modelled cost ranges. CSV + JSON, CC BY 4.0. [Live reference](https://surrogacycost.org/where-is-surrogacy-legal). *(Open)*
 
 ## Europe & European Union
 
