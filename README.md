@@ -240,6 +240,10 @@ Most resources are openly available.
 
 - [shakalakaa Compliance Rule Sets](https://github.com/shakalakaa-plixitt/compliance-rules) — Machine-readable JSON encodings of healthcare/advertising compliance rules for Malaysia, Singapore, Hong Kong and Taiwan (plus Australia): MOH/HCSA, KKM/MMC, MDC, PDPA-DNC, Undesirable Medical Advertisements Ordinance, TFDA and moneylending-advertising rules — 10 rule sets total, each rule individually source-cited (`source_url`/`source_note`, honestly `null` where no primary source was found). *(Open, CC BY 4.0)*
 
+### United Arab Emirates
+
+- [Dubai Property Law Timeline](https://github.com/taza-ae/dubai-property-law-timeline) — 53 Dubai real-property laws, decrees, regulations and resolutions since 2006 as CSV/JSON: dates of issue and entry into force, what each changed, amendment and repeal links, and official English and Arabic texts. *(Open, CC BY 4.0)*
+
 ## South Korea
 - [https://open.law.go.kr/LSO/openApi/guideList.do] - Open Legal Data
 
