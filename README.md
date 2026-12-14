@@ -263,6 +263,7 @@ Most resources are openly available.
 
 - [Australasian Legal Information Institute](http://www.austlii.edu.au/)
 - [Open Australian Legal Corpus: The First Multijurisdictional Open Corpus of Australian Legislative and Judicial Documents](https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus)
+- [Australian Privacy Act APP 1.7-1.9 ADM Disclosure Benchmark (Dec 2026)](https://github.com/jeremy665/au-smb-ai-automation-benchmark-2026) - Open CC-BY-4.0 Australian regulatory datasets mapping Privacy Act 1988 and POLA 2024 controls plus a 44-policy observational study of automated decision-making (ADM) disclosures (CSV/JSON). *(Open)*
 
 
 ---
