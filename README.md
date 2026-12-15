@@ -126,6 +126,10 @@ Most resources are openly available.
 - [OKF-Legal](https://github.com/apiotrowski-afk/okf-legal) — Open markdown+YAML profile and case-law reasoning-atom corpus (~1,100 Polish consumer-credit-law judgments, ~135k extracted reasoning units with verbatim quotes, holding direction, and ratio/obiter status), plus anti-hallucination consumption rules for LLM use. *(Open)*
 
 
+### Romania
+
+- [executare-silita-ro](https://github.com/execwise/executare-silita-ro) — Open guide and datasets on civil enforcement in Romania: glossary, procedural deadlines, enforcement fee scale and VAT rates in JSON/CSV, with article-level legal references. Published by [ExecWise](https://execwise.ro). *(Open, CC BY 4.0)*
+
 ### Switzerland
 
 - [Fedlex](https://www.fedlex.admin.ch/) — Official Swiss federal law portal (RDF/Linked Data available). *(Open)*
