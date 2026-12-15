@@ -128,7 +128,7 @@ Most resources are openly available.
 
 ### Romania
 
-- [executare-silita-ro](https://github.com/execwise/executare-silita-ro) — Open guide and datasets on civil enforcement in Romania: glossary, procedural deadlines, enforcement fee scale and VAT rates in JSON/CSV, with article-level legal references. *(Open, CC BY 4.0)*
+- [executare-silita-ro](https://github.com/execwise/executare-silita-ro) — Open guide and datasets on civil enforcement in Romania: glossary, procedural deadlines, enforcement fee scale and VAT rates in JSON/CSV, with article-level legal references. Published by [ExecWise](https://execwise.ro). *(Open, CC BY 4.0)*
 
 ### Switzerland
 
