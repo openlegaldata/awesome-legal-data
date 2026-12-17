@@ -214,6 +214,7 @@ Most resources are openly available.
 - [OpenNyAI Datasets](https://opennyai.org/datasets) — Indian legal NLP datasets (judgment summarization, QA, translation). *(Open)*
 - [ILDC (Indian Legal Documents Corpus)](https://github.com/Legal-NLP-EkStep/ILDC) — Public datasets for Indian judgment analysis/summarization (various releases). *(Open)*
 - [eCourtsIndia.com](https://ecourtsindia.com/) — Complete Case details, Orders & judgments (SC/HC/District Courts/tribunals), Research on Lawyers & litigants; full-text search. *(Open)*
+- [Indian Statute Compliance Dataset](https://www.kaggle.com/datasets/gurination/indian-statute-compliance-dataset) — 32-record open JSON/CSV engineering reference covering India's DPDP Act 2023, IT Act 2000, and MSMED Act 2006 (paired with [indian-statute-mcp](https://github.com/kinverylong-ai/indian-statute-mcp)). *(Open)*
 
 ### China
 
