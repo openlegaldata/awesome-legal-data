@@ -239,6 +239,7 @@ Most resources are openly available.
 ### Southeast Asia, Hong Kong & Taiwan
 
 - [shakalakaa Compliance Rule Sets](https://github.com/shakalakaa-plixitt/compliance-rules) — Machine-readable JSON encodings of healthcare/advertising compliance rules for Malaysia, Singapore, Hong Kong and Taiwan (plus Australia): MOH/HCSA, KKM/MMC, MDC, PDPA-DNC, Undesirable Medical Advertisements Ordinance, TFDA and moneylending-advertising rules — 10 rule sets total, each rule individually source-cited (`source_url`/`source_note`, honestly `null` where no primary source was found). *(Open, CC BY 4.0)*
+- [Pasal.id](https://pasal.id/) — Free searchable platform for 200,000+ Indonesian national and regional regulations (UU, PP, Perpres, Permen, Perda, UUD 1945; 4.2M+ articles) and Constitutional Court (MK) decisions, with article-level URLs, official source links, and a hosted MCP API (`https://mcp.pasal.id/mcp`). *(Open, API)*
 
 ## South Korea
 - [https://open.law.go.kr/LSO/openApi/guideList.do] - Open Legal Data
