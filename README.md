@@ -95,6 +95,7 @@ Most resources are openly available.
 
 - [BOE](https://www.boe.es/) — Spain’s Official State Gazette; laws & regulations + **Open Data**. *(Open, some API)* • Open data: <https://www.boe.es/datosabiertos/>
 - [CENDOJ](https://www.poderjudicial.es/cgpj/en/Services/CENDOJ/) — Judicial Documentation Center (Supreme Court & higher courts’ jurisprudence). *(Open)*
+- [Legia Spanish Legal Calculators](https://github.com/PabloCirre/legia-spanish-legal-calculators-mcp) — Open-source Go SDK, MCP reference specification, and deterministic statutory formulas for Spanish BOE calculations (Art. 56 ET severance pay, MASC LO 1/2025, Veri*factu). *(Open)*
 - [Westlaw Spain](https://www.thomsonreuters.es/es/soluciones-juridicas/westlaw) — Case law, legislation, commentary. *(Commercial)*
 - [La Ley (Wolters Kluwer)](https://laley.wolterskluwer.es/) — Spanish legal research platform. *(Commercial)*
 
