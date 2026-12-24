@@ -83,6 +83,8 @@ Most resources are openly available.
 
 - [Normattiva](https://www.normattiva.it/) — Official consolidated Italian legislation (1861-present). *(Open)*
 - [Italgiure (Corte di Cassazione)](https://www.italgiure.giustizia.it/) — Supreme Court case law database/portal. *(Mixed/Institutional)*
+- [Corte costituzionale Open Data](https://dati.cortecostituzionale.it/) — Official bulk archives of all Constitutional Court decisions and massime (1956-present), CC BY-SA 3.0. *(Open)*
+- [Italian Constitutional Court Decisions](https://apify.com/mastermina/italian-constitutional-court-decisions) — Unofficial API over the Court's open data (1956-present): full text, massime, challenged provisions, cited decisions; JSON/CSV and MCP, pay per result. *(Commercial, API)*
 - [De Jure (Giuffrè Francis Lefebvre)](https://dejure.giuffre.it/) — Case law, legislation, commentary. *(Commercial)*
 - [Pluris (Wolters Kluwer)](https://pluris.wolterskluwer.it/) — Comprehensive Italian legal research platform. *(Commercial)*
 - [Italia Corpus](https://github.com/ahmeabd/italia-corpus) — Full Italian legislation parsed to Markdown, updated daily. *(Open)*
