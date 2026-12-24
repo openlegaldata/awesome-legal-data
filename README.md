@@ -53,7 +53,7 @@ Most resources are openly available.
 - [ICLR](https://www.iclr.co.uk/) — Official Law Reports and case analysis. *(Commercial)*
 - [Westlaw UK](https://legal.thomsonreuters.com/en/uk-and-ireland/westlaw-uk) — UK cases, legislation, journals, and analytics. *(Commercial)*
 - [Lexis+ UK](https://www.lexisnexis.co.uk/legal/lexisplus-uk) — UK case law, legislation, commentary (Halsbury’s). *(Commercial)*
-
+- [Tenderline.uk](https://tenderline.uk/) - Searchable UK public procurement notices, lot-level contract awards, contracting authority and winning supplier records normalised from Find a Tender and Contracts Finder (Procurement Act 2023 / OCDS), with a hosted read-only OAuth 2.1 MCP server ([guide](https://tenderline.uk/ai-assistant)).
 
 ### Germany
 
