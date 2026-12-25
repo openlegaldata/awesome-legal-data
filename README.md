@@ -214,6 +214,8 @@ Most resources are openly available.
 - [OpenNyAI Datasets](https://opennyai.org/datasets) — Indian legal NLP datasets (judgment summarization, QA, translation). *(Open)*
 - [ILDC (Indian Legal Documents Corpus)](https://github.com/Legal-NLP-EkStep/ILDC) — Public datasets for Indian judgment analysis/summarization (various releases). *(Open)*
 - [eCourtsIndia.com](https://ecourtsindia.com/) — Complete Case details, Orders & judgments (SC/HC/District Courts/tribunals), Research on Lawyers & litigants; full-text search. *(Open)*
+- [KanoonGPT Indian Case Laws](https://huggingface.co/datasets/KanoonGPT/indian-case-laws) — 17.1M Indian case-law records from the Supreme Court and 25 High Courts (1950–2026), in Parquet format; Apache-2.0. *(Open)*
+- [KanoonGPT Indian Legal Documents](https://huggingface.co/datasets/KanoonGPT/indian-legal-documents) — 35,851 Indian legal documents covering statutes, rules and notifications (1970–2026), in Parquet format; Apache-2.0. *(Open)*
 
 ### China
 
