@@ -28,6 +28,7 @@ Most resources are openly available.
 - [CUAD](https://www.atticusprojectai.org/cuad) — Contract Understanding Atticus Dataset with expert-annotated clauses across 13 categories. *(Open)*
 - [Massive Legal Embedding Benchmark (MLEB)](https://isaacus.com/mleb) - A multidomain open-source benchmark for legal information retrieval. *(Open)*
 - [The Chancery Lane Project (TCLP)](https://labs.chancerylaneproject.org/project/tclp-clause-library/) — Open library of climate-aligned contract clauses across multiple jurisdictions *(Open)*
+- [Call Recording Laws Dataset](https://github.com/Siim/call-recording-laws-dataset) - Consent rules for recording phone calls in all 50 US states, DC and 33 countries, with 402 source links, confidence ratings and check dates; AI-assisted research, not reviewed by a lawyer. CSV/JSON, CC BY 4.0. *(Open)* [(HF)](https://huggingface.co/datasets/siimh/call-recording-laws)
 
 ## Europe & European Union
 
