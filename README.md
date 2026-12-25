@@ -77,6 +77,7 @@ Most resources are openly available.
 - [Judilibre (Cour de cassation)](https://www.courdecassation.fr/), [Judilibre API](https://www.courdecassation.fr/toutes-les-actualites/2021/10/01/judilibre-les-decisions-judiciaires-en-open-data) — Open data/API for Court of Cassation decisions. *(Open, API)*
 - [Doctrine.fr](https://www.doctrine.fr/) — Aggregated French case law with analytics. *(Commercial)*
 - [Dalloz](https://www.dalloz.fr/) — Codes, jurisprudence, and commentary (Encyclopédie Dalloz). *(Commercial)*
+- [PLF 2027 France Severance Formulas (fr-plf2027-indemnite-formulas)](https://github.com/yingjieapple2026-tech/fr-plf2027-indemnite-formulas) — MIT-licensed JavaScript implementation and CSV benchmark cases of French statutory severance rules (Code du travail Art. L1234-9, R1234-2, R1234-4), CGI Art. 80 duodecies / Art. 163-0 A quotient IR, CSG/CRDS 9.7%, and the PLF 2027 1 PASS cap. *(Open)*
 
 
 ### Italy
