@@ -28,6 +28,7 @@ Most resources are openly available.
 - [CUAD](https://www.atticusprojectai.org/cuad) — Contract Understanding Atticus Dataset with expert-annotated clauses across 13 categories. *(Open)*
 - [Massive Legal Embedding Benchmark (MLEB)](https://isaacus.com/mleb) - A multidomain open-source benchmark for legal information retrieval. *(Open)*
 - [The Chancery Lane Project (TCLP)](https://labs.chancerylaneproject.org/project/tclp-clause-library/) — Open library of climate-aligned contract clauses across multiple jurisdictions *(Open)*
+- [Cross-Border Legal Playbooks & 2026 Benchmark](https://github.com/lui8998/cross-border-legal-playbooks) — Open MIT dataset of 20 bilingual (EN/ZH) B2B contract starter templates, 20 primary-source statutory checklists across 8 jurisdictions, a zero-dependency Node.js MCP server, and the 2026 Cross-Border Legal Benchmark ([JSON](https://orbidlegal.com/benchmark/data.json)). *(Open, API)*
 
 ## Europe & European Union
 
