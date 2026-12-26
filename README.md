@@ -280,6 +280,7 @@ Most resources are openly available.
 - [Scripts to crawl English legal corpora](https://github.com/iliaschalkidis/LegalCrawler)
 - [LEGAL-BERT: The Muppets straight out of Law School](https://arxiv.org/abs/2010.02559)
 - [Law-OMNI-BERT-Project](https://github.com/Lukas-Justen/Law-OMNI-BERT-Project)
+- [IPtorch](https://iptorch.com) - Mechanical patent prior-art search, element-by-element claim charts, and a free remote MCP server for patent search and citation lookup.
 
 ## Other links
 
