@@ -246,6 +246,7 @@ Most resources are openly available.
 ### Russia
 - [https://github.com/irlcode/RusLawOD] - Open Legal Data
 - [IPBD.ru] - Open Legal Data
+- [yurzashchitasvo-skill](https://github.com/yurzashchitasvo/yurzashchitasvo-skill) — Russian-language Markdown reference cards on military and veterans' social protection, with federal and regional rules and links to sources. *(Open, CC BY 4.0)*
 ---
 
 ## Brazil
