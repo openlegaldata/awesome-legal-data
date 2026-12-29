@@ -246,6 +246,7 @@ Most resources are openly available.
 ### Russia
 - [https://github.com/irlcode/RusLawOD] - Open Legal Data
 - [IPBD.ru] - Open Legal Data
+- [Register of Unfair Suppliers: contracts after listing and register composition, 2025–2026](https://doi.org/10.5281/zenodo.25751930) — Eight aggregated tables on suppliers debarred under the public procurement laws 44-FZ and 223-FZ: contracts before and after listing, bankruptcies, entries in force by region, month and legal ground. CSV, documentation in Russian and English, CC BY 4.0. *(Open)*
 ---
 
 ## Brazil
