@@ -28,6 +28,7 @@ Most resources are openly available.
 - [CUAD](https://www.atticusprojectai.org/cuad) — Contract Understanding Atticus Dataset with expert-annotated clauses across 13 categories. *(Open)*
 - [Massive Legal Embedding Benchmark (MLEB)](https://isaacus.com/mleb) - A multidomain open-source benchmark for legal information retrieval. *(Open)*
 - [The Chancery Lane Project (TCLP)](https://labs.chancerylaneproject.org/project/tclp-clause-library/) — Open library of climate-aligned contract clauses across multiple jurisdictions *(Open)*
+- [BestEOR Global Employment & Statutory Payroll Law Dataset](https://besteor.co/employer-costs) - Source-cited CC BY 4.0 dataset of statutory employer payroll taxes, wage ceilings, minimum wages, notice periods, and EOR compliance rules across 139 countries, with CSV/JSON downloads and a public API/MCP endpoint. *(Open, API)* [[GitHub](https://github.com/founden-bot/besteor-global-employment-data)]
 
 ## Europe & European Union
 
