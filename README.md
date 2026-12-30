@@ -155,6 +155,7 @@ Most resources are openly available.
 ### Turkey
 - [https://acikveri.yagiz.dev/] - Open Legal Turkey
 - [Avukatistan](https://avukatistan.com) — Turkish legal research platform with case law, legislation, legal questions, and lawyer profile data. *(Open)*
+- [Turkish CBI Open Data](https://github.com/Ralegal/turkish-cbi-data) — Open data on Türkiye's citizenship-by-investment programme: thresholds, government costs, document requirements. *(Open, CC BY 4.0)*
 
 ## North America
 
