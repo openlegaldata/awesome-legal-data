@@ -288,7 +288,7 @@ Most resources are openly available.
 
 ## Contribute
 
-Have a dataset or platform to add (or found a broken link)? Open a PR or file an issue in your repo.
+Have a dataset or platform to add (or found a broken link)? Please read the [contribution guidelines](CONTRIBUTING.md) first, then open a pull request or file an issue.
 
 ## License
 
