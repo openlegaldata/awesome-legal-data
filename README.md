@@ -53,6 +53,7 @@ Most resources are openly available.
 - [ICLR](https://www.iclr.co.uk/) — Official Law Reports and case analysis. *(Commercial)*
 - [Westlaw UK](https://legal.thomsonreuters.com/en/uk-and-ireland/westlaw-uk) — UK cases, legislation, journals, and analytics. *(Commercial)*
 - [Lexis+ UK](https://www.lexisnexis.co.uk/legal/lexisplus-uk) — UK case law, legislation, commentary (Halsbury’s). *(Commercial)*
+- [VeriBulletin UK MCA M-Notices](https://mca-notices.veribulletin.com/) — Searchable daily index of UK Maritime and Coastguard Agency MSN, MGN, and MIN regulatory notices sourced from GOV.UK under UK OGL v3.0, with keyless OpenAPI 3.1 JSON/RSS/Atom feeds and a low-bandwidth `/lite` view. *(Open, API)*
 
 
 ### Germany
@@ -183,6 +184,7 @@ Most resources are openly available.
 - [US State Name-Change Requirements](https://github.com/small-business-software-maker/name-change-requirements-by-state) — US driver's-license / state-ID name-change requirements after marriage across 46 jurisdictions: issuing agency, fee, whether an in-person visit is required, the legal deadline (or a note where none is published), the official state source URL, and last-verified date. Each row links to its official government source. CSV + JSON, CC BY 4.0. [Live reference](https://namechangepacket.com/name-change-requirements-by-state/). *(Open)*
 - [US Federal AI Enforcement Tracker](https://vorplabs.com/ai-regulatory-updates/federal-enforcement) — 42 U.S. federal AI-related enforcement actions from the FTC, DOJ, SEC, FCC, and EEOC, with docket or file numbers, legal authorities, status, penalties or relief, and linked agency or court sources. Monthly versioned CSV and JSON releases, CC BY 4.0. *(Open)*
 - [Ezel](https://ezel.ai) — Free library of 21,000+ U.S. legal templates plus searchable collections of state attorney general opinions, bar ethics opinions, tax rulings, judge analytics, and 50-state surveys; free to search without an account. *(Open, Commercial)*
+- [VeriBulletin 503A/503B Compounding Pharmacy Index](https://compounding.veribulletin.com/) — Searchable FEI-keyed index of US FDA Form 483s, OAI/VAI inspections, Warning Letters, FMD-145 referrals, openFDA drug recalls, and state pharmacy board actions with keyless OpenAPI 3.1 JSON/RSS feeds. *(Open, API)*
 
 
 ### Canada
